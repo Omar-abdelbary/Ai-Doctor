@@ -1,0 +1,143 @@
+import { Language } from '../App';
+
+const translations = {
+    // General
+    aiDoctorAssistant: { 'en-US': 'AI Doctor Assistant', 'ar-SA': 'المساعد الطبي الذكي' },
+
+    // Auth Component
+    welcomeBack: { 'en-US': 'Welcome Back', 'ar-SA': 'مرحباً بعودتك' },
+    loginToContinue: { 'en-US': 'Log in to continue your health journey.', 'ar-SA': 'سجل الدخول لمتابعة رحلتك الصحية.' },
+    emailAddress: { 'en-US': 'Email address', 'ar-SA': 'البريد الإلكتروني' },
+    password: { 'en-US': 'Password', 'ar-SA': 'كلمة المرور' },
+    rememberMe: { 'en-US': 'Remember me', 'ar-SA': 'تذكرني' },
+    forgotPassword: { 'en-US': 'Forgot password?', 'ar-SA': 'هل نسيت كلمة المرور؟' },
+    logIn: { 'en-US': 'Log In', 'ar-SA': 'تسجيل الدخول' },
+    dontHaveAccount: { 'en-US': 'Don\'t have an account?', 'ar-SA': 'ليس لديك حساب؟' },
+    signUp: { 'en-US': 'Sign up', 'ar-SA': 'إنشاء حساب' },
+    createYourAccount: { 'en-US': 'Create Your Account', 'ar-SA': 'إنشاء حسابك' },
+    fullName: { 'en-US': 'Full Name', 'ar-SA': 'الاسم الكامل' },
+    basicInfoOptional: { 'en-US': 'Basic Info (Optional)', 'ar-SA': 'معلومات أساسية (اختياري)' },
+    age: { 'en-US': 'Age', 'ar-SA': 'العمر' },
+    weightKg: { 'en-US': 'Weight (kg)', 'ar-SA': 'الوزن (كغ)' },
+    heightCm: { 'en-US': 'Height (cm)', 'ar-SA': 'الطول (سم)' },
+    gender: { 'en-US': 'Gender', 'ar-SA': 'الجنس' },
+    selectGender: { 'en-US': 'Select Gender', 'ar-SA': 'اختر الجنس' },
+    male: { 'en-US': 'Male', 'ar-SA': 'ذكر' },
+    female: { 'en-US': 'Female', 'ar-SA': 'أنثى' },
+    other: { 'en-US': 'Other', 'ar-SA': 'آخر' },
+    preferNotToSay: { 'en-US': 'Prefer not to say', 'ar-SA': 'أفضل عدم القول' },
+    chronicConditionsOptional: { 'en-US': 'Chronic Conditions (Optional)', 'ar-SA': 'الحالات المزمنة (اختياري)' },
+    otherConditionPlaceholder: { 'en-US': 'Other...', 'ar-SA': 'حالة أخرى...' },
+    createAccount: { 'en-US': 'Create Account', 'ar-SA': 'إنشاء حساب' },
+    alreadyHaveAccount: { 'en-US': 'Already have an account?', 'ar-SA': 'هل لديك حساب بالفعل؟' },
+    resetPassword: { 'en-US': 'Reset Password', 'ar-SA': 'إعادة تعيين كلمة المرور' },
+    resetPasswordEmailPrompt: { 'en-US': 'Enter your email to receive a verification code.', 'ar-SA': 'أدخل بريدك الإلكتروني لاستلام رمز التحقق.' },
+    sendCode: { 'en-US': 'Send Code', 'ar-SA': 'إرسال الرمز' },
+    rememberYourPassword: { 'en-US': 'Remember your password?', 'ar-SA': 'هل تذكرت كلمة مرورك؟' },
+    backToLogin: { 'en-US': 'Back to Login', 'ar-SA': 'العودة لتسجيل الدخول' },
+    enterCode: { 'en-US': 'Enter Code', 'ar-SA': 'أدخل الرمز' },
+    enterCodePrompt: { 'en-US': 'A 6-character code was sent to your email.', 'ar-SA': 'تم إرسال رمز مكون من 6 أحرف إلى بريدك الإلكتروني.' },
+    verificationCodePlaceholder: { 'en-US': '6-character code', 'ar-SA': 'رمز مكون من 6 أحرف' },
+    verifyCode: { 'en-US': 'Verify Code', 'ar-SA': 'تحقق من الرمز' },
+    didntReceiveCode: { 'en-US': 'Didn\'t receive it?', 'ar-SA': 'لم تستلم الرمز؟' },
+    resendCode: { 'en-US': 'Resend code', 'ar-SA': 'إعادة إرسال الرمز' },
+    setNewPassword: { 'en-US': 'Set New Password', 'ar-SA': 'تعيين كلمة مرور جديدة' },
+    setNewPasswordPrompt: { 'en-US': 'Create a new, strong password.', 'ar-SA': 'أنشئ كلمة مرور جديدة وقوية.' },
+    newPassword: { 'en-US': 'New Password', 'ar-SA': 'كلمة المرور الجديدة' },
+    confirmNewPassword: { 'en-US': 'Confirm New Password', 'ar-SA': 'تأكيد كلمة المرور الجديدة' },
+    errorEnterEmailPassword: { 'en-US': 'Please enter both email and password.', 'ar-SA': 'الرجاء إدخال البريد الإلكتروني وكلمة المرور.' },
+    errorInvalidCredentials: { 'en-US': 'Invalid email or password. Please check your credentials or sign up.', 'ar-SA': 'البريد الإلكتروني أو كلمة المرور غير صالحة. يرجى التحقق من بياناتك أو إنشاء حساب جديد.' },
+
+    // Header
+    viewEHR: { 'en-US': 'View Electronic Health Record', 'ar-SA': 'عرض السجل الصحي الإلكتروني' },
+    editProfile: { 'en-US': 'Edit Profile', 'ar-SA': 'تعديل الملف الشخصي' },
+    logout: { 'en-US': 'Logout', 'ar-SA': 'تسجيل الخروج' },
+
+    // Symptom Checker
+    symptomChecker: { 'en-US': 'Symptom Checker', 'ar-SA': 'فاحص الأعراض' },
+    symptomCheckerDescription: { 'en-US': 'Describe your symptoms and upload any relevant medical images (e.g., X-ray) for an AI-powered analysis.', 'ar-SA': 'صف أعراضك وقم بتحميل أي صور طبية ذات صلة (مثل الأشعة السينية) لتحليل مدعوم بالذكاء الاصطناعي.' },
+    notMedicalAdvice: { 'en-US': 'This is not a substitute for professional medical advice.', 'ar-SA': 'هذا ليس بديلاً عن الاستشارة الطبية المتخصصة.' },
+    yourSymptoms: { 'en-US': 'Your Symptoms', 'ar-SA': 'الأعراض التي تشعر بها' },
+    toggleLanguage: { 'en-US': 'Toggle language', 'ar-SA': 'تبديل اللغة' },
+    stopRecording: { 'en-US': 'Stop recording', 'ar-SA': 'إيقاف التسجيل' },
+    startRecording: { 'en-US': 'Start recording', 'ar-SA': 'بدء التسجيل' },
+    uploadMedicalImagesOptional: { 'en-US': 'Upload Medical Images (Optional)', 'ar-SA': 'تحميل صور طبية (اختياري)' },
+    remove: { 'en-US': 'Remove', 'ar-SA': 'إزالة' },
+    clickToUpload: { 'en-US': 'Click to upload or drag and drop', 'ar-SA': 'انقر للتحميل أو السحب والإفلات' },
+    addOneOrMoreImages: { 'en-US': 'Add one or more images (PNG, JPG)', 'ar-SA': 'أضف صورة أو أكثر (PNG, JPG)' },
+    analyzeMySymptoms: { 'en-US': 'Analyze My Symptoms', 'ar-SA': 'تحليل أعراضي' },
+    or: { 'en-US': 'OR', 'ar-SA': 'أو' },
+    startVoiceConsultation: { 'en-US': 'Start Voice Consultation', 'ar-SA': 'بدء استشارة صوتية' },
+
+    // Dashboard
+    aiHealthAssessment: { 'en-US': 'AI Health Assessment', 'ar-SA': 'التقييم الصحي بالذكاء الاصطناعي' },
+    preliminaryAnalysisSummary: { 'en-US': 'Here is a summary of your preliminary analysis.', 'ar-SA': 'هنا ملخص لتحليلك الأولي.' },
+    triageLevel: { 'en-US': 'Triage Level', 'ar-SA': 'مستوى الفرز' },
+    probableConditions: { 'en-US': 'Probable Conditions', 'ar-SA': 'الحالات المحتملة' },
+    findASpecialist: { 'en-US': 'Find a Specialist', 'ar-SA': 'ابحث عن طبيب مختص' },
+    consultSpecialistIn: { 'en-US': 'The analysis suggests consulting with a specialist in:', 'ar-SA': 'يقترح التحليل استشارة أخصائي في:' },
+    searchOnGoogleMaps: { 'en-US': 'Search on Google Maps', 'ar-SA': 'ابحث على خرائط جوجل' },
+    summary: { 'en-US': 'Summary', 'ar-SA': 'الملخص' },
+    suggestedSpecialty: { 'en-US': 'Suggested Specialty', 'ar-SA': 'التخصص المقترح' },
+    confidence: { 'en-US': 'Confidence', 'ar-SA': 'مستوى الثقة' },
+    imageAnalysis: { 'en-US': 'Image Analysis', 'ar-SA': 'تحليل الصور' },
+    aiHighlighted: { 'en-US': 'AI Highlighted', 'ar-SA': 'تحديد الذكاء الاصطناعي' },
+    original: { 'en-US': 'Original', 'ar-SA': 'الأصلية' },
+    analyzing: { 'en-US': 'Analyzing...', 'ar-SA': 'جاري التحليل...' },
+    noAbnormalitiesNoted: { 'en-US': 'No abnormalities noted for annotation.', 'ar-SA': 'لم يتم ملاحظة أي تشوهات لتحديدها.' },
+    noImagesProvided: { 'en-US': 'No images were provided for analysis.', 'ar-SA': 'لم يتم تقديم أي صور للتحليل.' },
+    startNewAssessment: { 'en-US': 'Start New Assessment', 'ar-SA': 'بدء تقييم جديد' },
+
+    // Chat
+    askFollowUpQuestions: { 'en-US': 'Ask Follow-up Questions', 'ar-SA': 'اطرح أسئلة متابعة' },
+    askAboutResultsPlaceholder: { 'en-US': 'Ask a question about your results...', 'ar-SA': 'اسأل سؤالاً عن نتائجك...' },
+    medicationSuggestion: { 'en-US': 'Medication Suggestion', 'ar-SA': 'اقتراح دواء' },
+    chatError: { 'en-US': 'Sorry, I encountered an error. Please try again.', 'ar-SA': 'عذراً، واجهت خطأ. يرجى المحاولة مرة أخرى.' },
+
+    // EHR
+    ehrTitle: { 'en-US': 'Electronic Health Record (EHR)', 'ar-SA': 'السجل الصحي الإلكتروني (EHR)' },
+    ehrDescription: { 'en-US': 'A comprehensive history of your health assessments.', 'ar-SA': 'تاريخ شامل لتقييماتك الصحية.' },
+    downloadPDF: { 'en-US': 'Download PDF', 'ar-SA': 'تحميل PDF' },
+    generatingPDF: { 'en-US': 'Generating...', 'ar-SA': 'جاري الإنشاء...' },
+    noRecordsToDownload: { 'en-US': 'No records to download', 'ar-SA': 'لا توجد سجلات للتنزيل' },
+    patientInformation: { 'en-US': 'Patient Information', 'ar-SA': 'معلومات المريض' },
+    name: { 'en-US': 'Name', 'ar-SA': 'الاسم' },
+    email: { 'en-US': 'Email', 'ar-SA': 'البريد الإلكتروني' },
+    height: { 'en-US': 'Height', 'ar-SA': 'الطول' },
+    weight: { 'en-US': 'Weight', 'ar-SA': 'الوزن' },
+    chronicConditions: { 'en-US': 'Chronic Conditions', 'ar-SA': 'الحالات المزمنة' },
+    consultationHistory: { 'en-US': 'Consultation History', 'ar-SA': 'تاريخ الاستشارات' },
+    noConsultationHistory: { 'en-US': 'No consultation history found.', 'ar-SA': 'لم يتم العثور على تاريخ استشارات.' },
+    noConsultationHistoryDescription: { 'en-US': 'Your assessments will appear here once you complete them.', 'ar-SA': 'ستظهر تقييماتك هنا بمجرد إكمالها.' },
+    symptomsReported: { 'en-US': 'Symptoms Reported', 'ar-SA': 'الأعراض المبلغ عنها' },
+    triage: { 'en-US': 'Triage', 'ar-SA': 'الفرز' },
+    noAnnotationAvailable: { 'en-US': 'No annotation available.', 'ar-SA': 'لا يوجد تحديد متاح.' },
+    noDetailedAnalysis: { 'en-US': 'No detailed analysis provided.', 'ar-SA': 'لم يتم تقديم تحليل مفصل.' },
+
+    // Profile Modal
+    basicInfo: { 'en-US': 'Basic Info', 'ar-SA': 'المعلومات الأساسية' },
+    cancel: { 'en-US': 'Cancel', 'ar-SA': 'إلغاء' },
+    saveChanges: { 'en-US': 'Save Changes', 'ar-SA': 'حفظ التغييرات' },
+    errorNameEmpty: { 'en-US': 'Name cannot be empty.', 'ar-SA': 'لا يمكن أن يكون الاسم فارغًا.' },
+    profileUpdateSuccess: { 'en-US': 'Profile updated successfully!', 'ar-SA': 'تم تحديث الملف الشخصي بنجاح!' },
+
+    // Voice Call
+    voiceConsultation: { 'en-US': 'Voice Consultation', 'ar-SA': 'استشارة صوتية' },
+    endCall: { 'en-US': 'End Call', 'ar-SA': 'إنهاء المكالمة' },
+    statusListening: { 'en-US': 'Listening...', 'ar-SA': 'أستمع...' },
+    statusThinking: { 'en-US': 'Thinking...', 'ar-SA': 'أفكر...' },
+    statusSpeaking: { 'en-US': 'Speaking...', 'ar-SA': 'أتحدث...' },
+    statusReady: { 'en-US': 'Ready', 'ar-SA': 'جاهز' },
+    preliminaryAssessment: { 'en-US': 'Preliminary Assessment', 'ar-SA': 'تقييم أولي' },
+    typeYourMessage: { 'en-US': 'Type your message here...', 'ar-SA': 'اكتب رسالتك هنا...' },
+    uploadFile: { 'en-US': 'Upload file', 'ar-SA': 'تحميل ملف' },
+    sendMessage: { 'en-US': 'Send message', 'ar-SA': 'إرسال رسالة' },
+    startSpeaking: { 'en-US': 'Start speaking', 'ar-SA': 'ابدأ التحدث' },
+
+    // Footer
+    footerDisclaimer: { 'en-US': 'Disclaimer: This AI Doctor Assistant is for informational purposes only and does not constitute medical advice. Always consult with a qualified healthcare professional for any health concerns.', 'ar-SA': 'إخلاء مسؤولية: هذا المساعد الطبي الذكي هو لأغراض إعلامية فقط ولا يشكل نصيحة طبية. استشر دائمًا أخصائي رعاية صحية مؤهلًا لأي مخاوف صحية.' },
+};
+
+export const t = (key: keyof typeof translations, language: Language): string => {
+    return translations[key]?.[language] || key;
+};
